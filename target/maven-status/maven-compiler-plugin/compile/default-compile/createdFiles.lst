@@ -1,0 +1,8 @@
+com\hmj\domain\Character.class
+com\hmj\ui\Login.class
+App.class
+com\hmj\domain\User.class
+com\hmj\domain\EnemyCharacter.class
+com\hmj\domain\HeroCharacter.class
+com\hmj\util\DatabaseUtil.class
+com\hmj\ui\FightingGame.class
